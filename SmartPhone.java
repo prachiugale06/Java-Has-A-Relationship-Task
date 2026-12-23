@@ -8,7 +8,6 @@ public class SmartPhone extends Phone {
 	
 	public SmartPhone() {
 		super();
-		// TODO Auto-generated constructor stub
 	}
 	
 	public SmartPhone(String operatingSystem, int ram, int camera) {

@@ -7,7 +7,6 @@ public class CellPhone extends Phone {
 	
 	public CellPhone() {
 		super();
-		// TODO Auto-generated constructor stub
 	}
 	
 	public CellPhone(int batteryCapacity, String networkType) {

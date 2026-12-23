@@ -1,6 +1,6 @@
 package com.tka.dec22_Inheritance2;
 
-public class LandLinePhone {
+public class LandLinePhone extends Phone {
 	
 	private String connectionType;
 	private boolean callerId;
@@ -8,7 +8,6 @@ public class LandLinePhone {
 	
 	public LandLinePhone() {
 		super();
-		// TODO Auto-generated constructor stub
 	}
 	
 	public LandLinePhone(String connectionType, boolean callerId, String location) {

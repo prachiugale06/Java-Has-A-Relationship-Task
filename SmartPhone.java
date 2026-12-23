@@ -1,6 +1,6 @@
 package com.tka.dec22_Inheritance2;
 
-public class SmartPhone {
+public class SmartPhone extends Phone {
 	
 	private String operatingSystem;
 	private int ram;

@@ -1,6 +1,6 @@
 package com.tka.dec22_Inheritance2;
 
-public class CellPhone {
+public class CellPhone extends Phone {
 	
 	private int batteryCapacity;
 	private String networkType;
